@@ -1,0 +1,80 @@
+body {
+    margin: 30px;
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+th {
+    background-color: #eee;
+}
+
+.acciones form {
+    display: inline;
+}
+
+.acciones a {
+    margin-right: 8px;
+}
+
+.formulario-contenedor {
+    max-width: 500px;
+}
+
+.campo {
+    margin-bottom: 14px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.campo input, .campo select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 7px;
+}
+
+.mensaje {
+    color: green;
+}
+
+.error {
+    display: block;
+    color: #a00000;
+}
+
+@media (max-width: 700px) {
+    body {
+        margin: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 5px;
+    }
+}
