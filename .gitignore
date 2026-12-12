@@ -1,0 +1,19 @@
+# Maven
+/target/
+
+# IntelliJ / Eclipse / VS Code
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Base de datos H2 local
+*.mv.db
+*.trace.db
+*.lock.db
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
